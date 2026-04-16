@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Mbappe",
+    "edad": 28,
+    "ficha": 200000000,
+    "foto": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRTFu9aSzBugXpfgblcKLF6kwO-cpoJplerl3POtYq45MpiFAY-ZYzpAgKxKOIv2kwJ_4wU5yWIYtXrob4"
+  },
+  {
+    "nombre": "Valverde",
+    "edad": 26,
+    "ficha": 189072513,
+    "foto": "https://publish.realmadrid.com/content/dam/portals/realmadrid-com/es-es/sports/football/3kq9cckrnlogidldtdie2fkbl/players/federico-santiago-valverde-dipetta/assets/VALVERDE_550x650_SinParche_v2.png"
+  },
+  {
+    "nombre": "Carvajal",
+    "edad": 34,
+    "ficha": 202351035,
+    "foto": "https://assets.realmadrid.com/is/image/realmadrid/CARVAJAL_550x650_SinParche?$Mobile$&fit=wrap&wid=420"
+  },
+  {
+    "nombre": "Vinicius",
+    "edad": 27,
+    "ficha": 192351035,
+    "foto": "https://assets.realmadrid.com/is/image/realmadrid/VINICIUS_550x650_SinParche?$Mobile$&fit=wrap&wid=420"
+  }
+]
